@@ -1,0 +1,8 @@
+/.venv
+/.idea
+/temp
+/models
+**/__pycache__/
+.htpasswd.txt
+.htpasswd
+.env
